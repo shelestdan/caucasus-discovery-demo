@@ -1,0 +1,43 @@
+Физическая основа карты «Кавказ Дискавери»
+
+Рельеф взят из Natural Earth Shaded Relief Basic масштаба 1:10 000 000. За оттенки суши отвечает слой Cross-blended Hypsometric Tints масштаба 1:50 000 000. Он учитывает высоту и климат. Цветовые шкалы светлой и тёмной карт подобраны для этого приложения.
+
+Береговые очертания, озёра и реки взяты из Natural Earth Vector 5.1.2 масштаба 1:10 000 000. На обзорном слое показаны реки рангов 1–7. Глубины водоёмов на карте не отображаются.
+
+Исходные материалы
+https://www.naturalearthdata.com/downloads/10m-raster-data/10m-shaded-relief/
+https://naturalearth.s3.amazonaws.com/10m_raster/SR_HR.zip
+https://www.naturalearthdata.com/downloads/50m-raster-data/50m-cross-blend-hypso/
+https://naturalearth.s3.amazonaws.com/50m_raster/HYP_50M_SR_W.zip
+https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson
+Векторные файлы — ne_10m_land, ne_10m_lakes и ne_10m_rivers_lake_centerlines.
+
+Условия использования
+Natural Earth распространяет растровые и векторные исходники как общественное достояние (public domain). Авторы проекта — Том Паттерсон, Натаниэл Вон Келсо и участники Natural Earth.
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Координатная привязка
+Система координат WGS 84. Границы растра — 15°–125° в. д. и 32°–74° с. ш.
+Долгота и широта линейны. Север сверху. В логической области 1540 × 970 точка имеет координаты
+x = (долгота − 15) × 1540 / 110
+y = (74 − широта) × 970 / 42
+
+Файлы light.webp и dark.webp имеют размер 3080 × 1940 пикселей и одинаковые границы. Локальная сборка — scripts/build-basemap.py. В скрипте указаны контрольные суммы SHA-256 исходных данных.
+
+Подробный слой при приближении
+
+Гидрография hydro.json получена из Natural Earth Vector 5.1.2, масштаб 1:10 000 000. Добавлены очертания океана и линия берега из ne_10m_ocean и ne_10m_coastline. Векторные озёра и реки отображаются в координатах той же логической области. Общий масштаб исходника ограничивает детализацию малых водоёмов.
+
+Региональные пары WebP рассчитаны из цифровой модели высот Mapzen Terrain Tiles, полученной из AWS Open Data 10 декабря 2026 года. Охвачены Кавказ, Байкал, Алтай, Крым, север Кольского полуострова и Мангистау. Границы и пиксельные размеры каждой пары указаны в detail.json. Источник растра — 682 тайла Terrarium уровня 9. Высоты декодированы в метры, перепроецированы в линейные координаты карты и освещены с северо-запада. Тонкие горизонтали проведены через 250 м, основные — через 1000 м. Края изображений прозрачны для совмещения с обзорной картой.
+
+Происхождение региональных высот и условия использования
+Mapzen Terrain Tiles — Mapzen, a Linux Foundation project.
+Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+Global ETOPO1 terrain data — U.S. National Oceanic and Atmospheric Administration.
+Europe terrain data produced using Copernicus data and information funded by the European Union — EU-DEM layers.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/data-sources.md
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+https://github.com/tilezen/joerd/blob/master/docs/formats.md
+
+Сборка региональных слоёв и векторов — scripts/build-map-detail.py. Используются Pillow, NumPy и SciPy только при подготовке материалов. Скрипт проверяет контрольные суммы векторных источников и совокупную SHA-256 исходных тайлов. При открытии карты внешние тайлы не запрашиваются.

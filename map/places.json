@@ -1,0 +1,1329 @@
+{
+  "destinations": [
+    {
+      "id": "prielbrusye",
+      "name": "Приэльбрусье",
+      "lon": 42.43787,
+      "lat": 43.35254,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q43105",
+      "tourIds": [
+        "elbrus-arkhyz"
+      ]
+    },
+    {
+      "id": "arkhyz-region",
+      "name": "Архыз и Домбай",
+      "lon": 41.27837,
+      "lat": 43.56511,
+      "sourceUrl": "https://www.geonames.org/580939/",
+      "tourIds": [
+        "balkaria-arkhyz",
+        "arkhyz-elbrus"
+      ]
+    },
+    {
+      "id": "ossetia-balkaria",
+      "name": "Осетия и Балкария",
+      "lon": 44.51889,
+      "lat": 42.69694,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q207680",
+      "tourIds": [
+        "kazbek-elbrus",
+        "elbrus-kazbek"
+      ]
+    },
+    {
+      "id": "lago-naki",
+      "name": "Лаго-Наки",
+      "lon": 39.9044,
+      "lat": 44.0259,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4252386",
+      "tourIds": [
+        "elbrus-lago-naki",
+        "elbrus-lago-naki-long",
+        "elbrus-lago-naki-june"
+      ]
+    },
+    {
+      "id": "dagestan",
+      "name": "Дагестан",
+      "lon": 46.8278,
+      "lat": 43.0095,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q48945066",
+      "tourIds": [
+        "dagestan-blitz",
+        "dagestan",
+        "dagestan-moto"
+      ]
+    },
+    {
+      "id": "dagestan-chechnya",
+      "name": "Дагестан и Чечня",
+      "lon": 46.15306,
+      "lat": 42.77722,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1739762",
+      "tourIds": [
+        "dagestan-chechnya-short",
+        "dagestan-chechnya",
+        "dagestan-chechnya-moto",
+        "chechnya-dagestan"
+      ]
+    },
+    {
+      "id": "grozny-rally",
+      "name": "Грозный",
+      "lon": 45.68895,
+      "lat": 43.31195,
+      "sourceUrl": "https://www.geonames.org/558418/",
+      "tourIds": [
+        "alpha-tour-2026"
+      ]
+    },
+    {
+      "id": "stavropol-rally",
+      "name": "Ставрополь",
+      "lon": 41.9642,
+      "lat": 45.03442,
+      "sourceUrl": "https://www.geonames.org/487846/",
+      "tourIds": [
+        "alpha-stavropol"
+      ]
+    },
+    {
+      "id": "altay",
+      "name": "Алтай",
+      "lon": 87.66722,
+      "lat": 51.58417,
+      "sourceUrl": "https://www.geonames.org/1489805/",
+      "tourIds": [
+        "altay",
+        "altay-back",
+        "altay-ukok"
+      ]
+    },
+    {
+      "id": "baikal",
+      "name": "Байкал",
+      "lon": 108.00472,
+      "lat": 53.30278,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5513",
+      "tourIds": [
+        "baikal",
+        "baikal-back",
+        "baikal-2027"
+      ]
+    },
+    {
+      "id": "crimea",
+      "name": "Крымский полуостров",
+      "lon": 34.0,
+      "lat": 45.0,
+      "sourceUrl": "https://www.geonames.org/703862/",
+      "tourIds": [
+        "crimea-balaklava-kerch",
+        "crimea",
+        "crimea-bakhchisarai-kerch",
+        "crimea-sevastopol-kerch"
+      ]
+    },
+    {
+      "id": "kola",
+      "name": "Кольский полуостров",
+      "lon": 36,
+      "lat": 68,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q165608",
+      "tourIds": [
+        "rybachiy",
+        "teriberka-watercraft",
+        "kola-snow"
+      ]
+    },
+    {
+      "id": "karelia",
+      "name": "Карелия",
+      "lon": 33.13333,
+      "lat": 63.55,
+      "sourceUrl": "https://www.geonames.org/552548/",
+      "tourIds": [
+        "karelia",
+        "karelia-snow",
+        "karelia-valaam",
+        "karelia-august"
+      ]
+    },
+    {
+      "id": "lower-volga",
+      "name": "Нижняя Волга",
+      "lon": 44.4976,
+      "lat": 48.71378,
+      "sourceUrl": "https://www.geonames.org/472757/",
+      "tourIds": [
+        "astrakhan-saratov",
+        "astrakhan-volgograd",
+        "volgograd-astrakhan"
+      ]
+    },
+    {
+      "id": "mangystau",
+      "name": "Мангистау",
+      "lon": 54.07343,
+      "lat": 43.41397,
+      "sourceUrl": "https://kazakhstan.travel/ru/attractions/326",
+      "tourIds": [
+        "kazakhstan"
+      ]
+    },
+    {
+      "id": "mongolia",
+      "name": "Монголия",
+      "lon": 105.0,
+      "lat": 46.0,
+      "sourceUrl": "https://www.geonames.org/2029969/",
+      "tourIds": [
+        "mongolia",
+        "mongolia-back",
+        "mongolia-august"
+      ]
+    },
+    {
+      "id": "bashkiria",
+      "name": "Башкирия · Павловское водохранилище",
+      "lon": 56.64947,
+      "lat": 55.52796,
+      "sourceUrl": "https://www.geonames.org/863026/",
+      "tourIds": [
+        "ural-snow"
+      ]
+    },
+    {
+      "id": "south-ural",
+      "name": "Южный Урал",
+      "lon": 59.7925,
+      "lat": 55.25972,
+      "sourceUrl": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D0%B0%D0%B9_%28%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA%29",
+      "tourIds": [
+        "ural"
+      ]
+    },
+    {
+      "id": "armenia",
+      "name": "Армения",
+      "lon": 45.0,
+      "lat": 40.25,
+      "sourceUrl": "https://www.geonames.org/174982/",
+      "tourIds": [
+        "armenia"
+      ]
+    },
+    {
+      "id": "kyrgyzstan",
+      "name": "Киргизия",
+      "lon": 75.0,
+      "lat": 41.5,
+      "sourceUrl": "https://www.geonames.org/1527747/",
+      "tourIds": [
+        "kyrgyzstan"
+      ]
+    },
+    {
+      "id": "pamir",
+      "name": "Памир",
+      "lon": 75.31333,
+      "lat": 38.59417,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pamir_Mountains",
+      "tourIds": [
+        "pamir-moto",
+        "pamir-jeep"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "akakul",
+      "name": "Озеро Акакуль",
+      "lat": 55.6208,
+      "lon": 60.6582,
+      "sourceUrl": "https://www.geonames.org/1512083/"
+    },
+    {
+      "id": "akhtubinsk",
+      "name": "Ахтубинск",
+      "lat": 48.28339,
+      "lon": 46.16519,
+      "sourceUrl": "https://www.geonames.org/583798/"
+    },
+    {
+      "id": "aktash",
+      "name": "Акташ",
+      "lat": 50.313,
+      "lon": 87.602,
+      "sourceUrl": "https://www.geonames.org/1511997/"
+    },
+    {
+      "id": "aktau",
+      "name": "Актау",
+      "lat": 43.66105,
+      "lon": 51.17392,
+      "sourceUrl": "https://www.geonames.org/610612/"
+    },
+    {
+      "id": "alusta",
+      "name": "Алушта",
+      "lat": 44.67728,
+      "lon": 34.4097,
+      "sourceUrl": "https://www.geonames.org/713513/"
+    },
+    {
+      "id": "andi",
+      "name": "Анди",
+      "lat": 42.78359,
+      "lon": 46.26171,
+      "sourceUrl": "https://www.geonames.org/582123/"
+    },
+    {
+      "id": "argazi-reservoir",
+      "name": "Аргазинское водохранилище",
+      "lat": 55.391,
+      "lon": 60.3858,
+      "sourceUrl": "https://www.geonames.org/1511421/"
+    },
+    {
+      "id": "argun",
+      "name": "Аргун",
+      "lat": 43.29289,
+      "lon": 45.86691,
+      "sourceUrl": "https://www.geonames.org/581126/"
+    },
+    {
+      "id": "argwani",
+      "name": "Аргвани",
+      "lat": 42.80999,
+      "lon": 46.581,
+      "sourceUrl": "https://www.geonames.org/581129/"
+    },
+    {
+      "id": "arkhyz",
+      "name": "Архыз",
+      "lat": 43.56511,
+      "lon": 41.27837,
+      "sourceUrl": "https://www.geonames.org/580939/"
+    },
+    {
+      "id": "artibash",
+      "name": "Артыбаш",
+      "lat": 51.79278,
+      "lon": 87.27611,
+      "sourceUrl": "https://www.geonames.org/1511364/"
+    },
+    {
+      "id": "astrakhan",
+      "name": "Астрахань",
+      "lat": 46.34968,
+      "lon": 48.04076,
+      "sourceUrl": "https://www.geonames.org/580497/"
+    },
+    {
+      "id": "bakhchysarai",
+      "name": "Бахчисарай",
+      "lat": 44.75525,
+      "lon": 33.85782,
+      "sourceUrl": "https://www.geonames.org/712969/"
+    },
+    {
+      "id": "bao",
+      "name": "Телескоп БТА, САО РАН",
+      "lat": 43.64682,
+      "lon": 41.44045,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q787671"
+    },
+    {
+      "id": "bermamyt",
+      "name": "Плато Бермамыт",
+      "lat": 43.70611,
+      "lon": 42.44083,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q21636340"
+    },
+    {
+      "id": "blue-lakes",
+      "name": "Голубые озёра",
+      "lat": 43.22778,
+      "lon": 43.55,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4142612"
+    },
+    {
+      "id": "bolshie-koty",
+      "name": "Большие Коты",
+      "lat": 51.90528,
+      "lon": 105.07528,
+      "sourceUrl": "https://www.geonames.org/6942258/"
+    },
+    {
+      "id": "boszhira",
+      "name": "Урочище Босжира",
+      "lat": 43.41397,
+      "lon": 54.07343,
+      "sourceUrl": "https://kazakhstan.travel/ru/attractions/326"
+    },
+    {
+      "id": "chelyabinsk",
+      "name": "Челябинск",
+      "lat": 55.1611,
+      "lon": 61.42877,
+      "sourceUrl": "https://www.geonames.org/1508291/"
+    },
+    {
+      "id": "chirkey",
+      "name": "Чиркейское водохранилище",
+      "lat": 42.96667,
+      "lon": 46.88333,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4516205"
+    },
+    {
+      "id": "derbent",
+      "name": "Дербент",
+      "lat": 42.06622,
+      "lon": 48.28759,
+      "sourceUrl": "https://www.geonames.org/566532/"
+    },
+    {
+      "id": "dombay",
+      "name": "Домбай",
+      "lat": 43.29341,
+      "lon": 41.62838,
+      "sourceUrl": "https://www.geonames.org/565405/"
+    },
+    {
+      "id": "dzhily-su",
+      "name": "Урочище Джилы-Су",
+      "lat": 43.42939,
+      "lon": 42.50257,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q48947442"
+    },
+    {
+      "id": "eltyubu",
+      "name": "Эль-Тюбю",
+      "lat": 43.26835,
+      "lon": 43.15172,
+      "sourceUrl": "https://www.geonames.org/563491/"
+    },
+    {
+      "id": "esoyla",
+      "name": "Эссойла",
+      "lat": 61.86983,
+      "lon": 33.14901,
+      "sourceUrl": "https://www.geonames.org/563407/"
+    },
+    {
+      "id": "feodosiia",
+      "name": "Феодосия",
+      "lat": 45.03199,
+      "lon": 35.38153,
+      "sourceUrl": "https://www.geonames.org/709161/"
+    },
+    {
+      "id": "fiagdon",
+      "name": "Верхний Фиагдон",
+      "lat": 42.83454,
+      "lon": 44.30604,
+      "sourceUrl": "https://www.geonames.org/475003/"
+    },
+    {
+      "id": "fort-shevchenko",
+      "name": "Форт-Шевченко",
+      "lat": 44.50654,
+      "lon": 50.26388,
+      "sourceUrl": "https://www.geonames.org/609906/"
+    },
+    {
+      "id": "galiat",
+      "name": "Галиат",
+      "lat": 42.92198,
+      "lon": 43.85,
+      "sourceUrl": "https://www.geonames.org/562164/"
+    },
+    {
+      "id": "gamsutl",
+      "name": "Гамсутль",
+      "lat": 42.30313,
+      "lon": 46.99656,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q24937778"
+    },
+    {
+      "id": "gizhgit",
+      "name": "Озеро Гижгит",
+      "lat": 43.46597,
+      "lon": 42.98648,
+      "sourceUrl": "https://caucatalog.ru/lakes/html/188.html"
+    },
+    {
+      "id": "golden-horde",
+      "name": "Этнопарк «Золотая Орда»",
+      "lat": 52.81834,
+      "lon": 104.80025,
+      "sourceUrl": "https://baikalgo.ru/where/jetnopark-zolotaja-orda-ugolok-drevnej-burjatskoj-kultury/"
+    },
+    {
+      "id": "gorno-altaysk",
+      "name": "Горно-Алтайск",
+      "lat": 51.96056,
+      "lon": 85.91892,
+      "sourceUrl": "https://www.geonames.org/1506271/"
+    },
+    {
+      "id": "gremyachinsk",
+      "name": "Гремячинск",
+      "lat": 52.8,
+      "lon": 107.95,
+      "sourceUrl": "https://www.geonames.org/2023876/"
+    },
+    {
+      "id": "grozny",
+      "name": "Грозный",
+      "lat": 43.31195,
+      "lon": 45.68895,
+      "sourceUrl": "https://www.geonames.org/558418/"
+    },
+    {
+      "id": "gunib",
+      "name": "Гуниб",
+      "lat": 42.38689,
+      "lon": 46.961,
+      "sourceUrl": "https://www.geonames.org/557979/"
+    },
+    {
+      "id": "irkutsk",
+      "name": "Иркутск",
+      "lat": 52.29566,
+      "lon": 104.29076,
+      "sourceUrl": "https://www.geonames.org/2023469/"
+    },
+    {
+      "id": "kamyshin",
+      "name": "Камышин",
+      "lat": 50.0885,
+      "lon": 45.41277,
+      "sourceUrl": "https://www.geonames.org/553287/"
+    },
+    {
+      "id": "kanzhol",
+      "name": "Плато Канжол",
+      "lat": 43.59282,
+      "lon": 42.72407,
+      "sourceUrl": "https://www.plantarium.ru/lang/en/page/landscapes/point/13117.html"
+    },
+    {
+      "id": "karadakh",
+      "name": "Карадахская теснина",
+      "lat": 42.456,
+      "lon": 46.8916,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q110259413"
+    },
+    {
+      "id": "karagiye",
+      "name": "Впадина Карагие",
+      "lat": 43.50679,
+      "lon": 51.76597,
+      "sourceUrl": "https://www.geonames.org/609641/"
+    },
+    {
+      "id": "katuyaryk",
+      "name": "Перевал Кату-Ярык",
+      "lat": 50.91241,
+      "lon": 88.21557,
+      "sourceUrl": "https://www.welcometoaltai.ru/attractions/katu-jaryk/"
+    },
+    {
+      "id": "kerch",
+      "name": "Керчь",
+      "lat": 45.35675,
+      "lon": 36.47542,
+      "sourceUrl": "https://www.geonames.org/706524/"
+    },
+    {
+      "id": "kezenoy",
+      "name": "Озеро Кезеной-Ам",
+      "lat": 42.77722,
+      "lon": 46.15306,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1739762"
+    },
+    {
+      "id": "khar-nuur",
+      "name": "Озеро Хар-Нуур",
+      "lat": 48.35,
+      "lon": 96.1,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1062882"
+    },
+    {
+      "id": "khibiny-airport",
+      "name": "Аэропорт Хибины",
+      "lat": 67.46278,
+      "lon": 33.58556,
+      "sourceUrl": "https://hibiny.aero/images/docs/tech_param_aeroport_2026.pdf#page=1"
+    },
+    {
+      "id": "khoboy",
+      "name": "Мыс Хобой",
+      "lat": 53.41194,
+      "lon": 107.79028,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4498576"
+    },
+    {
+      "id": "khovsgol",
+      "name": "Озеро Хубсугул",
+      "lat": 51.10697,
+      "lon": 100.48645,
+      "sourceUrl": "https://www.geonames.org/6620453/"
+    },
+    {
+      "id": "khoy",
+      "name": "Хой",
+      "lat": 42.75308,
+      "lon": 46.13192,
+      "sourceUrl": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%B9_%28%D0%A7%D0%B5%D1%87%D0%BD%D1%8F%29"
+    },
+    {
+      "id": "khunzakh",
+      "name": "Хунзах",
+      "lat": 42.54286,
+      "lon": 46.70605,
+      "sourceUrl": "https://www.geonames.org/549105/"
+    },
+    {
+      "id": "khuzhir",
+      "name": "Хужир",
+      "lat": 53.19389,
+      "lon": 107.33972,
+      "sourceUrl": "https://www.geonames.org/2022143/"
+    },
+    {
+      "id": "kildin",
+      "name": "Остров Кильдин",
+      "lat": 69.35,
+      "lon": 34.06667,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q369864"
+    },
+    {
+      "id": "kislovodsk",
+      "name": "Кисловодск",
+      "lat": 43.91333,
+      "lon": 42.72083,
+      "sourceUrl": "https://www.geonames.org/548114/"
+    },
+    {
+      "id": "kivakka",
+      "name": "Гора Кивакка",
+      "lat": 66.205,
+      "lon": 30.5525,
+      "sourceUrl": "https://fr.wikipedia.org/wiki/Kivakkatunturi"
+    },
+    {
+      "id": "kosh-agach",
+      "name": "Кош-Агач",
+      "lat": 49.99273,
+      "lon": 88.67598,
+      "sourceUrl": "https://www.geonames.org/1502422/"
+    },
+    {
+      "id": "krasnodar",
+      "name": "Краснодар",
+      "lat": 45.04534,
+      "lon": 38.98178,
+      "sourceUrl": "https://www.geonames.org/542420/"
+    },
+    {
+      "id": "kubachi",
+      "name": "Кубачи",
+      "lat": 42.08598,
+      "lon": 47.60338,
+      "sourceUrl": "https://www.geonames.org/540078/"
+    },
+    {
+      "id": "kukas",
+      "name": "Озеро Кукас",
+      "lat": 66.44667,
+      "lon": 31.47083,
+      "sourceUrl": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BA%D0%B0%D1%81_%28%D0%BE%D0%B7%D0%B5%D1%80%D0%BE%29"
+    },
+    {
+      "id": "lago-naki-plateau",
+      "name": "Плато Лаго-Наки",
+      "lat": 44.0259,
+      "lon": 39.9044,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4252386"
+    },
+    {
+      "id": "listvyanka",
+      "name": "Листвянка",
+      "lat": 51.856,
+      "lon": 104.861,
+      "sourceUrl": "https://www.geonames.org/2020744/"
+    },
+    {
+      "id": "little-sea",
+      "name": "Малое Море",
+      "lat": 53.25,
+      "lon": 107.25028,
+      "sourceUrl": "https://www.geonames.org/2020422/"
+    },
+    {
+      "id": "makhachkala",
+      "name": "Махачкала",
+      "lat": 42.97782,
+      "lon": 47.50027,
+      "sourceUrl": "https://www.geonames.org/532096/"
+    },
+    {
+      "id": "marukha",
+      "name": "Марухское ущелье",
+      "lat": 43.62007,
+      "lon": 41.54619,
+      "sourceUrl": "https://enjoy-kavkaz.ru/journal/top-7-krasivykh-mest-marukhskogo-ushchelya"
+    },
+    {
+      "id": "mineralnye-airport",
+      "name": "Аэропорт Минеральные Воды",
+      "lat": 44.22507,
+      "lon": 43.08189,
+      "sourceUrl": "https://www.geonames.org/6300991/"
+    },
+    {
+      "id": "mongolian-altai",
+      "name": "Алтай (Монголия)",
+      "lat": 46.37222,
+      "lon": 96.25833,
+      "sourceUrl": "https://www.geonames.org/1516393/"
+    },
+    {
+      "id": "mostovskoy",
+      "name": "Мостовской",
+      "lat": 44.4115,
+      "lon": 40.79281,
+      "sourceUrl": "https://www.geonames.org/524809/"
+    },
+    {
+      "id": "muren",
+      "name": "Мурэн",
+      "lat": 49.63417,
+      "lon": 100.1625,
+      "sourceUrl": "https://www.geonames.org/2029945/"
+    },
+    {
+      "id": "murmansk",
+      "name": "Мурманск",
+      "lat": 68.96778,
+      "lon": 33.09922,
+      "sourceUrl": "https://www.geonames.org/524305/"
+    },
+    {
+      "id": "nalchik",
+      "name": "Нальчик",
+      "lat": 43.49806,
+      "lon": 43.61889,
+      "sourceUrl": "https://www.geonames.org/523523/"
+    },
+    {
+      "id": "nokho",
+      "name": "Пещера Нохъо",
+      "lat": 43.06511,
+      "lon": 46.83059,
+      "sourceUrl": "https://sarirtour.ru/sights/peshhera-noho/"
+    },
+    {
+      "id": "nuorunen",
+      "name": "Гора Нуорунен",
+      "lat": 66.14472,
+      "lon": 30.24472,
+      "sourceUrl": "https://ru.wikipedia.org/wiki/%D0%9D%D1%83%D0%BE%D1%80%D1%83%D0%BD%D0%B5%D0%BD"
+    },
+    {
+      "id": "ogoy",
+      "name": "Остров Огой",
+      "lat": 53.1275,
+      "lon": 106.99583,
+      "sourceUrl": "https://www.geonames.org/2018647/"
+    },
+    {
+      "id": "olkhon",
+      "name": "Ольхон",
+      "lat": 53.15667,
+      "lon": 107.38361,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Olkhon_Island"
+    },
+    {
+      "id": "olkhon-gate",
+      "name": "Ольхонские Ворота",
+      "lat": 53.00528,
+      "lon": 106.92667,
+      "sourceUrl": "https://www.geonames.org/2018528/"
+    },
+    {
+      "id": "paanajarvi",
+      "name": "Национальный парк Паанаярви",
+      "lat": 66.1625,
+      "lon": 30.54361,
+      "sourceUrl": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B0%D0%BD%D0%B0%D1%8F%D1%80%D0%B2%D0%B8_%28%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA%29"
+    },
+    {
+      "id": "pavlovskoe",
+      "name": "Павловское водохранилище",
+      "lat": 55.52796,
+      "lon": 56.64947,
+      "sourceUrl": "https://www.geonames.org/863026/"
+    },
+    {
+      "id": "petrozavodsk",
+      "name": "Петрозаводск",
+      "lat": 61.78491,
+      "lon": 34.34691,
+      "sourceUrl": "https://www.geonames.org/509820/"
+    },
+    {
+      "id": "priozersk",
+      "name": "Приозерск",
+      "lat": 61.04027,
+      "lon": 30.13915,
+      "sourceUrl": "https://www.geonames.org/505230/"
+    },
+    {
+      "id": "pyatigorsk",
+      "name": "Пятигорск",
+      "lat": 44.05,
+      "lon": 43.05036,
+      "sourceUrl": "https://www.geonames.org/503550/"
+    },
+    {
+      "id": "rybachy",
+      "name": "Полуостров Рыбачий",
+      "lat": 69.7,
+      "lon": 32.6,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q973752"
+    },
+    {
+      "id": "rybachy-musta",
+      "name": "Хребет Муста-Тунтури",
+      "lat": 69.63705,
+      "lon": 31.82245,
+      "sourceUrl": "https://www.geonames.org/524160/"
+    },
+    {
+      "id": "saltinsky",
+      "name": "Салтинский водопад",
+      "lat": 42.39006,
+      "lon": 47.06633,
+      "sourceUrl": "https://xcourse.me/makhachkala/sight/saltinskij-vodopad"
+    },
+    {
+      "id": "saratov",
+      "name": "Саратов",
+      "lat": 51.54048,
+      "lon": 45.9901,
+      "sourceUrl": "https://www.geonames.org/498677/"
+    },
+    {
+      "id": "sarykum",
+      "name": "Бархан Сарыкум",
+      "lat": 43.00917,
+      "lon": 47.23083,
+      "sourceUrl": "https://oopt.info/shtilmark/library/Sarykumskie_barhany.pdf#page=3"
+    },
+    {
+      "id": "sevastopol",
+      "name": "Севастополь",
+      "lat": 44.60795,
+      "lon": 33.52134,
+      "sourceUrl": "https://www.geonames.org/694423/"
+    },
+    {
+      "id": "shali",
+      "name": "Шали",
+      "lat": 43.14806,
+      "lon": 45.90194,
+      "sourceUrl": "https://www.geonames.org/495957/"
+    },
+    {
+      "id": "sharoy",
+      "name": "Шарой",
+      "lat": 42.63009,
+      "lon": 45.80634,
+      "sourceUrl": "https://www.geonames.org/495642/"
+    },
+    {
+      "id": "simferopol",
+      "name": "Симферополь",
+      "lat": 44.95719,
+      "lon": 34.11079,
+      "sourceUrl": "https://www.geonames.org/693805/"
+    },
+    {
+      "id": "sudak",
+      "name": "Судак",
+      "lat": 44.84924,
+      "lon": 34.97471,
+      "sourceUrl": "https://www.geonames.org/692315/"
+    },
+    {
+      "id": "sulak-canyon",
+      "name": "Сулакский каньон",
+      "lat": 43.0095,
+      "lon": 46.8278,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q48945066"
+    },
+    {
+      "id": "syamozero",
+      "name": "Сямозеро",
+      "lat": 61.91667,
+      "lon": 33.16667,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1519853"
+    },
+    {
+      "id": "taganay",
+      "name": "Национальный парк Таганай",
+      "lat": 55.25972,
+      "lon": 59.7925,
+      "sourceUrl": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D0%B0%D0%B9_%28%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA%29"
+    },
+    {
+      "id": "teberda",
+      "name": "Теберда",
+      "lat": 43.44384,
+      "lon": 41.74142,
+      "sourceUrl": "https://n2j.ru/geo/teberda"
+    },
+    {
+      "id": "teletskoye",
+      "name": "Телецкое озеро",
+      "lat": 51.58417,
+      "lon": 87.66722,
+      "sourceUrl": "https://www.geonames.org/1489805/"
+    },
+    {
+      "id": "teriberka",
+      "name": "Териберка",
+      "lat": 69.16088,
+      "lon": 35.14527,
+      "sourceUrl": "https://www.geonames.org/483379/"
+    },
+    {
+      "id": "turgoyak",
+      "name": "Озеро Тургояк",
+      "lat": 55.1541,
+      "lon": 60.0537,
+      "sourceUrl": "https://www.geonames.org/1488936/"
+    },
+    {
+      "id": "ufa",
+      "name": "Уфа",
+      "lat": 54.74306,
+      "lon": 55.96779,
+      "sourceUrl": "https://www.geonames.org/479561/"
+    },
+    {
+      "id": "ukok",
+      "name": "Плато Укок",
+      "lat": 49.3077,
+      "lon": 87.5947,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q264227"
+    },
+    {
+      "id": "ulan-bator",
+      "name": "Улан-Батор",
+      "lat": 47.90771,
+      "lon": 106.88324,
+      "sourceUrl": "https://www.geonames.org/2028462/"
+    },
+    {
+      "id": "ulan-ude",
+      "name": "Улан-Удэ",
+      "lat": 51.82648,
+      "lon": 107.59979,
+      "sourceUrl": "https://www.geonames.org/2014407/"
+    },
+    {
+      "id": "upper-balkaria",
+      "name": "Верхняя Балкария",
+      "lat": 43.12583,
+      "lon": 43.45528,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q15978662"
+    },
+    {
+      "id": "uvildy",
+      "name": "Озеро Увильды",
+      "lat": 55.5305,
+      "lon": 60.4961,
+      "sourceUrl": "https://www.geonames.org/1487928/"
+    },
+    {
+      "id": "valaam",
+      "name": "Остров Валаам",
+      "lat": 61.37107,
+      "lon": 30.94402,
+      "sourceUrl": "https://www.geonames.org/477315/"
+    },
+    {
+      "id": "vladikavkaz",
+      "name": "Владикавказ",
+      "lat": 43.04101,
+      "lon": 44.66986,
+      "sourceUrl": "https://www.geonames.org/473249/"
+    },
+    {
+      "id": "volgograd",
+      "name": "Волгоград",
+      "lat": 48.71378,
+      "lon": 44.4976,
+      "sourceUrl": "https://www.geonames.org/472757/"
+    },
+    {
+      "id": "yanisyarvi",
+      "name": "Озеро Янисъярви",
+      "lat": 61.97719,
+      "lon": 30.95961,
+      "sourceUrl": "https://www.geonames.org/469080/"
+    },
+    {
+      "id": "zelenetskaya",
+      "name": "Зеленецкая губа",
+      "lat": 69.1191,
+      "lon": 36.093,
+      "sourceUrl": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%B5%D1%86%D0%BA%D0%B0%D1%8F_%28%D0%B3%D1%83%D0%B1%D0%B0%29"
+    },
+    {
+      "id": "zhanaozen",
+      "name": "Жанаозен",
+      "lat": 43.34116,
+      "lon": 52.86192,
+      "sourceUrl": "https://www.geonames.org/607610/"
+    }
+  ],
+  "itineraries": {
+    "elbrus-arkhyz": [
+      "mineralnye-airport",
+      "pyatigorsk",
+      "gizhgit",
+      "dzhily-su",
+      "kanzhol",
+      "kislovodsk",
+      "bermamyt",
+      "teberda",
+      "marukha",
+      "bao",
+      "arkhyz"
+    ],
+    "dagestan-blitz": [
+      "makhachkala",
+      "gunib",
+      "saltinsky",
+      "gamsutl",
+      "karadakh",
+      "khunzakh",
+      "argwani",
+      "sulak-canyon",
+      "sarykum"
+    ],
+    "crimea": [
+      "kerch",
+      "feodosiia",
+      "sudak",
+      "bakhchysarai",
+      "sevastopol"
+    ],
+    "dagestan-chechnya": [
+      "makhachkala",
+      "sarykum",
+      "chirkey",
+      "sulak-canyon",
+      "saltinsky",
+      "gamsutl",
+      "karadakh",
+      "gunib",
+      "khunzakh",
+      "argwani",
+      "kezenoy",
+      "khoy",
+      "sharoy",
+      "shali",
+      "argun",
+      "grozny"
+    ],
+    "balkaria-arkhyz": [
+      "nalchik",
+      "blue-lakes",
+      "gizhgit",
+      "dzhily-su",
+      "kanzhol",
+      "kislovodsk",
+      "bermamyt",
+      "teberda",
+      "dombay",
+      "marukha",
+      "bao",
+      "arkhyz",
+      "mineralnye-airport"
+    ],
+    "altay": [
+      "gorno-altaysk",
+      "teletskoye",
+      "katuyaryk",
+      "aktash",
+      "kosh-agach"
+    ],
+    "arkhyz-elbrus": [
+      "mineralnye-airport",
+      "arkhyz",
+      "bao",
+      "marukha",
+      "dombay",
+      "bermamyt",
+      "kislovodsk",
+      "kanzhol",
+      "dzhily-su",
+      "gizhgit"
+    ],
+    "baikal": [
+      "irkutsk",
+      "listvyanka",
+      "bolshie-koty",
+      "olkhon-gate",
+      "olkhon",
+      "little-sea",
+      "ogoy",
+      "khoboy",
+      "ulan-ude"
+    ],
+    "dagestan": [
+      "makhachkala",
+      "sarykum",
+      "chirkey",
+      "sulak-canyon",
+      "saltinsky",
+      "gamsutl",
+      "karadakh",
+      "gunib",
+      "khunzakh",
+      "argwani",
+      "nokho"
+    ],
+    "kazbek-elbrus": [
+      "vladikavkaz",
+      "fiagdon",
+      "galiat",
+      "upper-balkaria",
+      "blue-lakes",
+      "eltyubu",
+      "gizhgit",
+      "dzhily-su",
+      "kanzhol",
+      "kislovodsk",
+      "mineralnye-airport"
+    ],
+    "elbrus-lago-naki": [
+      "mineralnye-airport",
+      "bermamyt",
+      "teberda",
+      "dombay",
+      "marukha",
+      "bao",
+      "arkhyz",
+      "mostovskoy",
+      "lago-naki-plateau",
+      "krasnodar"
+    ],
+    "elbrus-lago-naki-long": [
+      "mineralnye-airport",
+      "gizhgit",
+      "dzhily-su",
+      "kanzhol",
+      "kislovodsk",
+      "bermamyt",
+      "teberda",
+      "dombay",
+      "marukha",
+      "bao",
+      "arkhyz"
+    ],
+    "rybachiy": [
+      "murmansk",
+      "rybachy-musta",
+      "rybachy"
+    ],
+    "dagestan-moto": [
+      "makhachkala",
+      "derbent",
+      "kubachi",
+      "saltinsky",
+      "gamsutl",
+      "karadakh",
+      "gunib",
+      "khunzakh",
+      "argwani",
+      "sulak-canyon",
+      "nokho",
+      "sarykum"
+    ],
+    "dagestan-chechnya-moto": [
+      "grozny",
+      "shali",
+      "sharoy",
+      "khoy",
+      "kezenoy",
+      "andi",
+      "sulak-canyon",
+      "nokho",
+      "gunib",
+      "saltinsky",
+      "karadakh",
+      "chirkey",
+      "derbent",
+      "makhachkala"
+    ],
+    "karelia": [
+      "priozersk",
+      "yanisyarvi",
+      "syamozero",
+      "esoyla",
+      "petrozavodsk"
+    ],
+    "astrakhan-saratov": [
+      "astrakhan",
+      "akhtubinsk",
+      "volgograd",
+      "kamyshin",
+      "saratov"
+    ],
+    "astrakhan-volgograd": [
+      "astrakhan",
+      "akhtubinsk",
+      "volgograd"
+    ],
+    "volgograd-astrakhan": [
+      "volgograd",
+      "akhtubinsk",
+      "astrakhan"
+    ],
+    "mongolia": [
+      "irkutsk",
+      "khovsgol",
+      "muren",
+      "mongolian-altai",
+      "ulan-bator"
+    ],
+    "kazakhstan": [
+      "aktau",
+      "fort-shevchenko",
+      "boszhira",
+      "zhanaozen",
+      "karagiye"
+    ],
+    "ural-snow": [
+      "ufa",
+      "pavlovskoe"
+    ],
+    "karelia-snow": [
+      "khibiny-airport",
+      "kukas",
+      "paanajarvi",
+      "nuorunen",
+      "kivakka"
+    ],
+    "ural": [
+      "chelyabinsk",
+      "akakul",
+      "uvildy",
+      "taganay",
+      "turgoyak",
+      "argazi-reservoir"
+    ],
+    "teriberka-watercraft": [
+      "murmansk",
+      "teriberka",
+      "zelenetskaya",
+      "kildin"
+    ],
+    "altay-back": [
+      "gorno-altaysk",
+      "kosh-agach",
+      "aktash",
+      "katuyaryk",
+      "teletskoye",
+      "artibash"
+    ],
+    "altay-ukok": [
+      "gorno-altaysk",
+      "kosh-agach",
+      "ukok",
+      "katuyaryk",
+      "teletskoye",
+      "artibash"
+    ],
+    "crimea-bakhchisarai-kerch": [
+      "sevastopol",
+      "bakhchysarai",
+      "alusta",
+      "sudak",
+      "feodosiia",
+      "kerch"
+    ],
+    "crimea-sevastopol-kerch": [
+      "simferopol",
+      "alusta",
+      "sudak",
+      "feodosiia",
+      "kerch"
+    ],
+    "chechnya-dagestan": [
+      "grozny",
+      "shali",
+      "khoy",
+      "sharoy",
+      "kezenoy",
+      "argwani",
+      "saltinsky",
+      "gamsutl",
+      "karadakh",
+      "gunib",
+      "sulak-canyon",
+      "nokho",
+      "sarykum",
+      "makhachkala"
+    ],
+    "baikal-back": [
+      "ulan-ude",
+      "gremyachinsk",
+      "olkhon",
+      "little-sea",
+      "ogoy",
+      "khoboy",
+      "olkhon-gate",
+      "bolshie-koty",
+      "listvyanka",
+      "irkutsk"
+    ],
+    "karelia-valaam": [
+      "petrozavodsk",
+      "syamozero",
+      "yanisyarvi",
+      "valaam",
+      "priozersk"
+    ],
+    "mongolia-back": [
+      "ulan-bator",
+      "mongolian-altai",
+      "khar-nuur",
+      "muren",
+      "khovsgol",
+      "irkutsk"
+    ],
+    "baikal-2027": [
+      "irkutsk",
+      "golden-horde",
+      "olkhon",
+      "khoboy",
+      "ogoy",
+      "khuzhir",
+      "listvyanka"
+    ]
+  },
+  "unlocatedTourIds": [
+    "russian-north-jeep"
+  ]
+}
